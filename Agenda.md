@@ -7,7 +7,7 @@
     * CSS - layouts
     * CSS - using an external file
   * Leaving file:// behind
-* HTTP 
+  * HTTP 
 * Server-side
   * Installing Ruby
   * Server-side code with Ruby Sinatra views
