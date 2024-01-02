@@ -13,6 +13,6 @@
   * Server-side code with Ruby Sinatra views
   * Sinatra routes (get)
   * HTTP POST and HTML FORMs
-  * JavaScript (on the client-side) 
-    * JavaScript - using an external file 
+* JavaScript (on the client-side) 
+  * JavaScript - using an external file 
 
