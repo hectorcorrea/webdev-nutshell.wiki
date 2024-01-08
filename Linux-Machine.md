@@ -7,6 +7,9 @@ gem install sinatra
 gem install webrick
 ```
 
+`gem install byebug` does not seem to work on Linux.
+
+
 After that
 ```
 ruby hello.rb
