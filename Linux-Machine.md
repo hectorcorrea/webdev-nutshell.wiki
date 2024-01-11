@@ -15,7 +15,7 @@ After that
 ruby hello.rb
 ```
 
-Update [webdemo1.rb](https://github.com/hectorcorrea/webdev-nutshell/wiki/webdemo1.rb) to use port 80 and the active IP:
+Update [webdemo1.rb] to use port 80 and the active IP:
 
 ```
 set :port, 80
