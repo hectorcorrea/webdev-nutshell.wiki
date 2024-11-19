@@ -1,4 +1,4 @@
-First time
+First we install the dependencies:
 ```
 apt install ruby
 apt-get install puma
@@ -8,11 +8,18 @@ cd webdev-nutshell
 gem install sinatra rackup
 ```
 
-
-After that
+Testing that Ruby runs:
 ```
 ruby hello.rb
 ```
+
+Testing a web program in Ruby:
+```
+ruby webdemo1.rb
+```
+
+You should be able to view the result by going to http://xx.xx.xx.xx:3000/ where `xx.xx.xx.xx` is the IP address of the Linux box.
+
 
 Update [webdemo1.rb] to use port 80 and the active IP:
 
