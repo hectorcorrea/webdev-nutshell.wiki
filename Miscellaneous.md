@@ -1,6 +1,13 @@
 ## Creating a Docker container with Ruby on it
 
-Create the docker image
+Clone this repo 
+```
+git clone https://github.com/hectorcorrea/webdev-nutshell.git
+cd webdev-nutshell
+```
+
+Once inside the `webdev-nutshell` directory create the docker image (the command must be run on the same folder as the `Dockerfile` is saved):
+
 ```
 docker build -t ruby-image .
 ```
