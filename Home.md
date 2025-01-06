@@ -4,8 +4,8 @@
 
 [[webdemo1.py]] Web example with Python and Flask
 
-[[Ruby installation without Docker]]
+[[Ruby and Docker]] Installing Ruby in a Docker container 
 
-[[Ruby and Docker]]
+[[Ruby installation without Docker]] Installing Ruby directly on your machine 
 
 [[More Resources]]
