@@ -1,5 +1,8 @@
 ## Creating a Docker container with Ruby on it
 
+These steps are a manual process to create the Docker container and connect VS Code to it than what's indicated on the [tutorial.md](https://github.com/hectorcorrea/webdev-nutshell/blob/main/tutorial.md) file on the workshop materials. But they can help troubleshoot if people have problems or if VS Code acts up.
+
+
 Clone this repo 
 ```
 git clone https://github.com/hectorcorrea/webdev-nutshell.git
@@ -25,6 +28,13 @@ docker start ruby-server
 SSH into the container
 ```
 docker exec -it ruby-server /bin/bash
+```
+
+Or Launch VS Code, select "Attach to a Running Container", and select the `/ruby-server` container. Once you are connected you can run the following commands from the VS Code Terminal to get the code in the container and work directly from it:
+
+```
+git clone https://github.com/hectorcorrea/webdev-nutshell.git
+cd webdev-nutshell
 ```
 
 ## Docker clean up
