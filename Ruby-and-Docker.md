@@ -3,7 +3,7 @@
 These steps are a manual process to create the Docker container and connect VS Code to it than what's indicated on the [tutorial.md](https://github.com/hectorcorrea/webdev-nutshell/blob/main/tutorial.md) file on the workshop materials. But they can help troubleshoot if people have problems or if VS Code acts up.
 
 
-Clone this repo 
+Clone this repo (you only need the `Dockerfile` from the repo so technically you can just get that one file.)
 ```
 git clone https://github.com/hectorcorrea/webdev-nutshell.git
 cd webdev-nutshell
